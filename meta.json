@@ -1,0 +1,34 @@
+{
+  "name": "QR Code Generator",
+  "slug": "qr-code",
+  "href": "/qr-code",
+  "description": "Generate QR codes with custom colors and sizes.",
+  "icon": "▦",
+  "collections": [
+    "ads",
+    "everyone"
+  ],
+  "keywords": [
+    "qr",
+    "barcode",
+    "scan"
+  ],
+  "faq": [
+    {
+      "q": "What can I encode in a QR code?",
+      "a": "URLs, plain text, email addresses (mailto:), phone numbers (tel:), WiFi credentials (WIFI:S:...;T:WPA;P:...;;), SMS, and vCard contact info."
+    },
+    {
+      "q": "Can I customize the QR code colors?",
+      "a": "Yes. Set a custom foreground and background color. Make sure the contrast ratio is high enough for scanners to read the code reliably."
+    },
+    {
+      "q": "What download formats are available?",
+      "a": "PNG (for print and web), SVG (vector, scalable to any size), and WebP. SVG is recommended for print and large-format use."
+    },
+    {
+      "q": "Is there an error correction level setting?",
+      "a": "Yes. Higher error correction (Level H) lets the QR code be read even when 30% of it is obscured — useful if you plan to add a logo in the center."
+    }
+  ]
+}
